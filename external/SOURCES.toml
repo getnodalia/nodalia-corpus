@@ -1,0 +1,143 @@
+# Open test corpora that Nodalia apps are checked against. Nothing listed here is copied into
+# this repository: `tools/fetch-external.py` fetches each source at its commit and checks `sha256`.
+# Licences are the upstream repository's; check each before redistributing anything.
+
+[source.assimp]
+repo = "https://github.com/assimp/assimp"
+commit = "50c27b53b18ac897ab681d36bd29dc23954c1550"
+paths = ["test/models/IFC", "test/models/OBJ", "test/models/STEP", "test/models/STL"]
+licence = "BSD-3-Clause"
+apps = ["torno", "vortia"]
+about = "3D models: STEP, IFC, OBJ, STL"
+files = 50
+sha256 = "d32e9b3d83c6367d6d31077bad11e8974e55df310af6687a4bc274451e0bd365"
+
+[source.calamine]
+repo = "https://github.com/tafia/calamine"
+commit = "0b99b0a8979b1ee81fa5f3b15e68275ca1d07630"
+paths = ["tests"]
+licence = "MIT"
+apps = ["celdas"]
+about = "Spreadsheets: XLSX, XLSB, XLS, ODS"
+files = 218
+sha256 = "7316d4fa76866d34b0a5fd84df5d09d9f813779e6515aa66c7469f899e7d83be"
+
+[source.cpython]
+repo = "https://github.com/python/cpython"
+commit = "b40f5b9fc3993952ffe32ac14f622ba3373c55a3"
+paths = ["Lib/test/cjkencodings", "Lib/test/encoded_modules", "Lib/test/test_json", "Lib/test/tokenizedata", "Lib/test/xmltestdata"]
+licence = "PSF-2.0"
+apps = ["codigo"]
+about = "Text in legacy encodings, JSON, XML, source files"
+files = 126
+sha256 = "2c56444ceefe79b679954e9127ee8d66a0c04b876c4a6532bb75caa89959c75f"
+
+[source.kicad]
+repo = "https://github.com/KiCad/kicad-source-mirror"
+commit = "29e507923544a9845dbef6d4acaa2bbbfa542160"
+paths = ["demos"]
+licence = "see the repository (local use only, never redistributed)"
+apps = ["circuito"]
+about = "KiCad demo boards and schematics"
+files = 709
+sha256 = "c2cd0037ffa0fafedda31af8ec0bc79dc5adfeda0678d699b5ad4f591ac0886a"
+
+[source.lottie]
+repo = "https://github.com/airbnb/lottie-web"
+commit = "bede03d25d232826e0c9dca1733d542d8a7754fb"
+paths = ["test/animations"]
+licence = "MIT (some third-party samples)"
+apps = ["pulso"]
+about = "Lottie animations"
+files = 15
+sha256 = "4fa97f4d6a3db9901ee007f472caf43caa75690c7625b02ba03d7cbba669b781"
+
+[source.mail]
+repo = "https://github.com/mikel/mail"
+commit = "d645d7b5b7d03218b0bc8971ef041c991a63f5f7"
+paths = ["spec/fixtures"]
+licence = "MIT"
+apps = ["buzon"]
+about = "RFC 822 / MIME messages"
+files = 113
+sha256 = "173ebd011260237db9b8fc8b489c8e1a276c2ce2084f10731f08763d1c225a0a"
+
+[source.ngspice]
+repo = "https://github.com/ngspice/ngspice"
+commit = "032b1c32c4dbad45ff132bcfac1dbecadbd8abb0"
+paths = ["examples"]
+licence = "BSD-3-Clause"
+apps = ["circuito"]
+about = "SPICE netlists"
+files = 175
+sha256 = "2341e248b855f6cfa465acfe818c42abc17924a1b85444a09c411eaf238b2b6e"
+
+[source.pdfjs]
+repo = "https://github.com/mozilla/pdf.js"
+commit = "99b87c5d5def9240e31daa1b9c18a1e85b9f2bb9"
+paths = ["test"]
+licence = "Apache-2.0"
+apps = ["papel"]
+about = "PDF files, including malformed ones"
+files = 1773
+sha256 = "56e89d954eb0da0dfa257a514bfa63ffeb192e648496f3bf6ecd59de91a3b2da"
+
+[source.poi]
+repo = "https://github.com/apache/poi"
+commit = "2915fbea02307270f9137d678ffaa79343f97f18"
+paths = ["test-data/document", "test-data/slideshow", "test-data/spreadsheet"]
+licence = "Apache-2.0"
+apps = ["letra", "celdas", "lamina"]
+about = "DOC, DOCX, PPT, PPTX, XLS, XLSX"
+files = 1432
+sha256 = "80c9ba391e2ee406909bcea9e36e8d99681a576619dc17ed8f4f4c83df14d3b0"
+
+[source.python-docx]
+repo = "https://github.com/python-openxml/python-docx"
+commit = "e45454602b53e8e572b179ccf1c91093ec9f4ed7"
+paths = ["features/steps/test_files", "tests/test_files"]
+licence = "MIT"
+apps = ["letra"]
+about = "DOCX"
+files = 93
+sha256 = "b2be80aca8d100f9d8729e6316dba70b7bf5503c4d01d95bea3f30a92a64723f"
+
+[source.python-pptx]
+repo = "https://github.com/scanny/python-pptx"
+commit = "278b47b1dedd5b46ee84c286e77cdfb0bf4594be"
+paths = ["features/steps/test_files", "tests/test_files"]
+licence = "MIT"
+apps = ["lamina"]
+about = "PPTX"
+files = 214
+sha256 = "3604db9973763a2e65e967195761780d727c6d5fb33250e7267c390d8a1ba72c"
+
+[source.resvg]
+repo = "https://github.com/linebender/resvg"
+commit = "e627252fd9378872e71ec69b0dd1511d2200e744"
+paths = ["crates/resvg/tests/tests"]
+licence = "MIT OR Apache-2.0"
+apps = ["pluma", "trama", "anima", "pliego", "lamina"]
+about = "SVG files with reference PNGs"
+files = 3635
+sha256 = "1d90868818fdd42c24ad0fdca6d27234dac77510c55839b829b07f2f2dc1117e"
+
+[source.matroska]
+repo = "https://github.com/ietf-wg-cellar/matroska-test-files"
+commit = "e6965e5ca666322ed93e2748a10a4f132309e005"
+paths = ["."]
+licence = "CC-BY-3.0"
+apps = ["toma"]
+about = "Matroska / WebM files"
+files = 21
+sha256 = "207b78b1baa1e28d6a0462b9682ae7cc62f8a48b2b9c82e836cfef2b5c5f7f53"
+
+[source.mp4parse]
+repo = "https://github.com/mozilla/mp4parse-rust"
+commit = "e9ee67b77f1eca99939f3e06e9adc09bf368cf3a"
+paths = ["mp4parse/tests", "mp4parse_capi/tests"]
+licence = "MPL-2.0"
+apps = ["toma"]
+about = "MP4, MOV, AVIF files"
+files = 123
+sha256 = "480f5e6f7d570a5271192ae21602f81b7636f264829e8d9c29efff9a116329a9"
