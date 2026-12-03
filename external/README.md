@@ -37,8 +37,9 @@ from its default branch. "Fixed" links the pull request; "open" is recorded in t
 | `pdfjs` | Papel | 1,088 of 1,105 files open; 17 are refused (9 unreadable, 8 password protected, as expected). Open: a few outlier pages differ from pdfium, and some rare colour spaces, JBIG2 and JPX streams. |
 | `cpython` (encodings) | Código | Open: files in legacy encodings are refused (17 of 751), and the README overstates how encodings are kept. UTF-8 files round trip. |
 | `mail` | Buzón | The message reader was exercised on a headless harness; the GTK interface could not be built here and was not checked. |
-| `matroska`, `mp4parse` | Toma | Not run yet. |
-| `assimp` | Torno, Vortia | Not run yet. |
+| `matroska`, `mp4parse` | Toma | No crash or hang on 117 files. All 8 Matroska files probe; 3 are not decoded (two use Microsoft MPEG-4 v2, one Theora), with a clear error. MP4 files with video decode. Refused: AVIF stills, init-only segments, and two damaged files (`zero_empty_stsc.mp4`, `test_case_1185230.mp4`), all with errors. Open: Theora, and AVIF stills. |
+| `assimp` (OBJ, STL) | Vortia | 32 files, no crashes. Refused with a clear message: UTF-16 OBJ (`box_UTF16BE.obj`), a number written `3.1+e2`, and OBJ files with only points or lines. The rest read, and `vortia repair` reports the open or over-shared edges of the ones that are not watertight. IFC files are not read by any app yet. |
+| STEP | Torno, Vortia | No STEP files in `assimp` at this commit; a STEP source is still to be found. |
 
 Not covered: pictures of each app in light and dark themes. The checks above run the apps'
 importers and renderers headless, which shows whether a file opens and how it renders, not how the

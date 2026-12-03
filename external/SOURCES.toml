@@ -5,10 +5,10 @@
 [source.assimp]
 repo = "https://github.com/assimp/assimp"
 commit = "50c27b53b18ac897ab681d36bd29dc23954c1550"
-paths = ["test/models/IFC", "test/models/OBJ", "test/models/STEP", "test/models/STL"]
+paths = ["test/models/IFC", "test/models/OBJ", "test/models/STL"]
 licence = "BSD-3-Clause"
-apps = ["torno", "vortia"]
-about = "3D models: STEP, IFC, OBJ, STL"
+apps = ["vortia"]
+about = "3D models: IFC, OBJ, STL (this commit has no STEP files)"
 files = 50
 sha256 = "d32e9b3d83c6367d6d31077bad11e8974e55df310af6687a4bc274451e0bd365"
 
